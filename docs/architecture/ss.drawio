@@ -1,0 +1,80 @@
+<mxfile host="65bd71144e">
+    <diagram id="vBgIyVoWdDhI0SFlXp1R" name="第 1 页">
+        <mxGraphModel dx="825" dy="853" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;终端&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;显示层&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="100" width="640" x="20" y="450" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;数据&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;统一层&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="100" width="640" x="20" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;协议&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;处理层&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="640" x="20" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;外部&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;数据&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="640" x="20" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-6" edge="1" parent="1" source="oILYWy1RFj_LfRwIIR6p-1" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="oILYWy1RFj_LfRwIIR6p-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;赛事消息&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;MQTT/UDP&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="210" x="100" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-5" edge="1" parent="1" source="oILYWy1RFj_LfRwIIR6p-2" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oILYWy1RFj_LfRwIIR6p-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;主图传&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;udp&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="186" x="354" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-13" edge="1" parent="1" source="oILYWy1RFj_LfRwIIR6p-3" style="edgeStyle=none;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="oILYWy1RFj_LfRwIIR6p-7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(130, 139, 184, 0.19) rgb(34, 36, 54);&quot;&gt;rm27_transport + rm27_protocol&lt;/b&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(130, 139, 184, 0.19) rgb(34, 36, 54);&quot;&gt;&lt;span style=&quot;color: rgb(30, 41, 59);&quot;&gt;独立 MQTT Worker + sessionToken&lt;/span&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="90" width="210" x="100" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-14" edge="1" parent="1" source="oILYWy1RFj_LfRwIIR6p-4" style="edgeStyle=none;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="493.66666666666674" y="340" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(130, 139, 184, 0.19) rgb(34, 36, 54); font-size: 11px;&quot;&gt;rm27_video（低延迟视频链）&lt;/b&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(130, 139, 184, 0.19) rgb(34, 36, 54); font-size: 11px;&quot;&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-size: 11px;&quot;&gt;UDP HEVC 分片重组 + CustomByte H.264&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="90" width="186" x="354" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-8" edge="1" parent="1" source="oILYWy1RFj_LfRwIIR6p-7" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="oILYWy1RFj_LfRwIIR6p-9">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="290" y="369.66666666666674" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-23" edge="1" parent="1" source="oILYWy1RFj_LfRwIIR6p-7" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="oILYWy1RFj_LfRwIIR6p-16">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;统一比赛数据&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="130" x="90" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-20" edge="1" parent="1" source="oILYWy1RFj_LfRwIIR6p-9" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="oILYWy1RFj_LfRwIIR6p-17">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;特殊事件&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="310" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-22" edge="1" parent="1" source="oILYWy1RFj_LfRwIIR6p-15" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oILYWy1RFj_LfRwIIR6p-18">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;视频流&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="460" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;全局地图显示&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="130" x="90" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;语音播报&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="310" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="oILYWy1RFj_LfRwIIR6p-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;图传显示&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="460" y="470" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

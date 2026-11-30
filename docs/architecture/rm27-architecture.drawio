@@ -1,0 +1,160 @@
+<mxfile host="65bd71144e">
+    <diagram id="rm27-arch-main" name="RM27 技术架构">
+        <mxGraphModel dx="746" dy="771" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1360" pageHeight="920" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;fontColor=#0F172A;" value="RM27 自定义终端技术架构" vertex="1">
+                    <mxGeometry height="32" width="1280" x="40" y="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#64748B;" value="Qt6 / C++17 模块化分层架构 · 官方自定义终端协议 V1.0.0（32 Topics / UDP HEVC）· 操作间有线互联 · 多角色双屏终端" vertex="1">
+                    <mxGeometry height="22" width="1280" x="40" y="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="prod_frame" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=1.5;arcSize=3;" value="" vertex="1">
+                    <mxGeometry height="540" width="1280" x="160" y="91" as="geometry"/>
+                </mxCell>
+                <mxCell id="tier1_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1F2;strokeColor=#FDA4AF;strokeWidth=1.2;arcSize=6;" value="" vertex="1">
+                    <mxGeometry height="108" width="1240" x="60" y="96" as="geometry"/>
+                </mxCell>
+                <mxCell id="tier1_label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;fontColor=#9F1239;" value="应用与多角色终端层&#xa;rm27_app" vertex="1">
+                    <mxGeometry height="88" width="136" x="72" y="106" as="geometry"/>
+                </mxCell>
+                <mxCell id="t1_heavy" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F43F5E;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;重装操作手终端（双屏）&lt;/b&gt;&lt;br/&gt;主屏：第一视角 / 42mm HUD&lt;br/&gt;副屏：科技核心装配引导 &amp;amp; 副视角" vertex="1">
+                    <mxGeometry height="76" width="250" x="220" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="t1_infantry" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F43F5E;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;步兵操作手终端（单屏）&lt;/b&gt;&lt;br/&gt;第一视角 HUD / 性能体系选择&lt;br/&gt;超热小地图高亮 / 分场景补弹" vertex="1">
+                    <mxGeometry height="76" width="250" x="490" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="t1_commander" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F43F5E;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;指挥手终端（双屏）&lt;/b&gt;&lt;br/&gt;主屏：CP 控制度 / 四阵地 / 地图&lt;br/&gt;副屏：全队多视角矩阵 &amp;amp; 飞镖哨兵" vertex="1">
+                    <mxGeometry height="76" width="250" x="760" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="t1_safe" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#DC2626;fontSize=11;fontColor=#7F1D1D;arcSize=10;" value="&lt;b&gt;双屏编排 &amp;amp; 赛场合规&lt;/b&gt;&lt;br/&gt;HDMI 副屏布局 · 队列化语音告警&lt;br/&gt;赛场模式（无赞助商 S42 / 无无线 S50）" vertex="1">
+                    <mxGeometry height="76" width="250" x="1030" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="tier2_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDF2F8;strokeColor=#F9A8D4;strokeWidth=1.2;arcSize=6;" value="" vertex="1">
+                    <mxGeometry height="86" width="1240" x="60" y="232" as="geometry"/>
+                </mxCell>
+                <mxCell id="tier2_label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;fontColor=#9D174D;" value="展示与动作门面层&#xa;rm27_presentation" vertex="1">
+                    <mxGeometry height="66" width="136" x="72" y="242" as="geometry"/>
+                </mxCell>
+                <mxCell id="t2_vm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#EC4899;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;只读 QML ViewModel 投影&lt;/b&gt;&lt;br/&gt;统一暴露比赛状态、CP、阵地进度、8 车态势、视频帧源与数据新鲜度" vertex="1">
+                    <mxGeometry height="58" width="520" x="220" y="246" as="geometry"/>
+                </mxCell>
+                <mxCell id="t2_action" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DB2777;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;强类型 ActionFacade（唯一上行入口）&lt;/b&gt;&lt;br/&gt;命令合法性校验 · 人工授权确认 · 限频与回执追踪（QML 不直连协议）" vertex="1">
+                    <mxGeometry height="58" width="520" x="760" y="246" as="geometry"/>
+                </mxCell>
+                <mxCell id="tier3_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDF4;strokeColor=#86EFAC;strokeWidth=1.2;arcSize=6;" value="" vertex="1">
+                    <mxGeometry height="114" width="1240" x="60" y="346" as="geometry"/>
+                </mxCell>
+                <mxCell id="tier3_label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;fontColor=#166534;" value="领域状态与分析层&#xa;rm27_domain&#xa;（无 UI / 协议依赖）" vertex="1">
+                    <mxGeometry height="94" width="136" x="72" y="356" as="geometry"/>
+                </mxCell>
+                <mxCell id="t3_control" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#22C55E;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;战场控制与 CP Store&lt;/b&gt;&lt;br/&gt;R/B 前哨与基地四阵地状态&lt;br/&gt;带符号占领计时 · CP 速率与胜负推演" vertex="1">
+                    <mxGeometry height="82" width="250" x="220" y="362" as="geometry"/>
+                </mxCell>
+                <mxCell id="t3_roster" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#22C55E;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;单位阵容与后勤 Store&lt;/b&gt;&lt;br/&gt;8 车状态与雷达融合 · 基地 λ 衰减&lt;br/&gt;经济 / Buff / 哨兵姿态 / 新鲜度守卫" vertex="1">
+                    <mxGeometry height="82" width="250" x="490" y="362" as="geometry"/>
+                </mxCell>
+                <mxCell id="t3_heavy" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#22C55E;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;重装装配与规则引擎&lt;/b&gt;&lt;br/&gt;科技核心 1~4 级 · 15s 战亡脱离缓冲&lt;br/&gt;模块化 42mm 动态解锁 · JSON 规则表" vertex="1">
+                    <mxGeometry height="82" width="250" x="760" y="362" as="geometry"/>
+                </mxCell>
+                <mxCell id="t3_tactical" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#16A34A;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;战术分析 &amp;amp; 时间线存储&lt;/b&gt;&lt;br/&gt;CP 优先策略 · 威胁排序 · 28×15m 映射&lt;br/&gt;JSONL TimelineStore &amp;amp; 确定性回放" vertex="1">
+                    <mxGeometry height="82" width="250" x="1030" y="362" as="geometry"/>
+                </mxCell>
+                <mxCell id="tier4_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#93C5FD;strokeWidth=1.2;arcSize=6;" value="" vertex="1">
+                    <mxGeometry height="114" width="1240" x="60" y="488" as="geometry"/>
+                </mxCell>
+                <mxCell id="tier4_label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;fontColor=#1E40AF;" value="协议与接入适配层&#xa;protocol / transport&#xa;video / mesh" vertex="1">
+                    <mxGeometry height="94" width="136" x="72" y="498" as="geometry"/>
+                </mxCell>
+                <mxCell id="t4_mqtt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#3B82F6;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;rm27_transport + rm27_protocol&lt;/b&gt;&lt;br/&gt;独立 MQTT Worker + sessionToken&lt;br/&gt;32 Topics Proto3 optional · 反腐败 DTO" vertex="1">
+                    <mxGeometry height="82" width="250" x="220" y="504" as="geometry"/>
+                </mxCell>
+                <mxCell id="t4_video" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6366F1;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;rm27_video（低延迟视频链）&lt;/b&gt;&lt;br/&gt;UDP HEVC 分片重组 + CustomByte H.264&lt;br/&gt;硬解抽象 (VAAPI/NVDEC/VT) · λ² 感知" vertex="1">
+                    <mxGeometry height="82" width="250" x="490" y="504" as="geometry"/>
+                </mxCell>
+                <mxCell id="t4_mesh" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDFA;strokeColor=#0D9488;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;TerminalMeshBus（有线互联）&lt;/b&gt;&lt;br/&gt;操作间有线组播态势总线（可选）&lt;br/&gt;全队动态状态补盲 · 副视角视频转发" vertex="1">
+                    <mxGeometry height="82" width="250" x="760" y="504" as="geometry"/>
+                </mxCell>
+                <mxCell id="t4_input" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;CustomInputBridge（外设接入）&lt;/b&gt;&lt;br/&gt;键鼠输入抓捕 · 60B 外设协议打包&lt;br/&gt;USB HID 手柄 / 机械臂主手 / 串口" vertex="1">
+                    <mxGeometry height="82" width="250" x="1030" y="504" as="geometry"/>
+                </mxCell>
+                <mxCell id="tier5_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#FCD34D;strokeWidth=1.2;arcSize=6;" value="" vertex="1">
+                    <mxGeometry height="96" width="1280" x="40" y="652" as="geometry"/>
+                </mxCell>
+                <mxCell id="tier5_label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;fontColor=#92400E;" value="赛场外部接口&#xa;&amp; 硬件外设" vertex="1">
+                    <mxGeometry height="68" width="144" x="58" y="666" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_broker" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F59E0B;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;赛事引擎 MQTT Broker&lt;/b&gt;&lt;br/&gt;192.168.12.1:3333（操作间 RJ45）" vertex="1">
+                    <mxGeometry height="60" width="250" x="220" y="670" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_video" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F59E0B;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;UDP 图传 &amp;amp; 机载自定义流&lt;/b&gt;&lt;br/&gt;UDP :3334 HEVC 1080p60 · 0x0310" vertex="1">
+                    <mxGeometry height="60" width="250" x="490" y="670" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_peers" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#14B8A6;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;操作间同队自定义终端&lt;/b&gt;&lt;br/&gt;重装 / 步兵3 / 步兵4 / 指挥手（纯有线）" vertex="1">
+                    <mxGeometry height="60" width="250" x="760" y="670" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_hid" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F59E0B;fontSize=11;fontColor=#1E293B;arcSize=10;" value="&lt;b&gt;自定义控制硬件&lt;/b&gt;&lt;br/&gt;键鼠 / 游戏手柄 / 机械臂主手控制器" vertex="1">
+                    <mxGeometry height="60" width="250" x="1030" y="670" as="geometry"/>
+                </mxCell>
+                <mxCell id="tier6_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=1.2;dashed=1;dashPattern=6 4;arcSize=6;" value="" vertex="1">
+                    <mxGeometry height="106" width="1280" x="40" y="782" as="geometry"/>
+                </mxCell>
+                <mxCell id="tier6_label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontStyle=1;fontColor=#475569;" value="离线模拟与工程验证&#xa;（不进入生产依赖）" vertex="1">
+                    <mxGeometry height="70" width="144" x="58" y="800" as="geometry"/>
+                </mxCell>
+                <mxCell id="s_sim" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0284C7;fontSize=11;fontColor=#0C4A6E;arcSize=10;" value="&lt;b&gt;独立协议模拟器（sim/）&lt;/b&gt;&lt;br/&gt;FastAPI + Socket.IO + MQTT / UDP&lt;br/&gt;CP / 四阵地 / 重装装配 / λ² 降采样模拟" vertex="1">
+                    <mxGeometry height="74" width="335" x="220" y="798" as="geometry"/>
+                </mxCell>
+                <mxCell id="s_test" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFCCB;strokeColor=#65A30D;fontSize=11;fontColor=#365314;arcSize=10;" value="&lt;b&gt;契约与回放测试（tests/）&lt;/b&gt;&lt;br/&gt;单一 Proto 双端生成 · 32/32 Wire Golden&lt;br/&gt;领域规则单测 · JSONL 无硬件端到端回放" vertex="1">
+                    <mxGeometry height="74" width="335" x="585" y="798" as="geometry"/>
+                </mxCell>
+                <mxCell id="s_release" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E8FF;strokeColor=#9333EA;fontSize=11;fontColor=#581C87;arcSize=10;" value="&lt;b&gt;开源治理与发布门禁（tools/release/）&lt;/b&gt;&lt;br/&gt;CMake 模块边界 · QML Lint · 资产授权校验&lt;br/&gt;跨平台打包（AppImage / ZIP / DMG / Docker）&amp;amp; SBOM" vertex="1">
+                    <mxGeometry height="74" width="330" x="950" y="798" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_e1_t4" edge="1" parent="1" source="e_broker" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;endArrow=classic;strokeColor=#2563EB;strokeWidth=1.6;fontSize=10;fontColor=#1E40AF;labelBackgroundColor=#FFFFFF;" target="t4_mqtt" value="MQTT">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_e2_t4" edge="1" parent="1" source="e_video" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;strokeColor=#4F46E5;strokeWidth=1.6;fontSize=10;fontColor=#3730A3;labelBackgroundColor=#FFFFFF;" target="t4_video" value="UDP">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_e3_t4" edge="1" parent="1" source="e_peers" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;endArrow=classic;strokeColor=#0D9488;strokeWidth=1.6;fontSize=10;fontColor=#115E59;labelBackgroundColor=#FFFFFF;" target="t4_mesh" value="有线 LAN">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_e4_t4" edge="1" parent="1" source="e_hid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;strokeColor=#D97706;strokeWidth=1.6;fontSize=10;fontColor=#92400E;labelBackgroundColor=#FFFFFF;" target="t4_input" value="HID / 串口">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_t4_t3_proto" edge="1" parent="1" source="t4_mqtt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;endArrow=classic;strokeColor=#2563EB;strokeWidth=1.5;fontSize=10;fontColor=#1E40AF;labelBackgroundColor=#F8FAFC;" target="t3_control" value="DTO 状态 / 上行">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_t4_t3_video" edge="1" parent="1" source="t4_video" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#4F46E5;strokeWidth=1.5;fontSize=10;fontColor=#3730A3;labelBackgroundColor=#F8FAFC;" target="t3_roster" value="帧句柄 / 链路态">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_t4_t3_mesh" edge="1" parent="1" source="t4_mesh" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;endArrow=classic;strokeColor=#0D9488;strokeWidth=1.5;fontSize=10;fontColor=#115E59;labelBackgroundColor=#F8FAFC;" target="t3_heavy" value="全队态势融合">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_t4_t3_input" edge="1" parent="1" source="t4_input" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#D97706;strokeWidth=1.5;fontSize=10;fontColor=#92400E;labelBackgroundColor=#F8FAFC;" target="t3_tactical" value="控制事件">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_t3_t2_up" edge="1" parent="1" source="tier3_bg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#16A34A;strokeWidth=1.6;fontSize=10;fontColor=#166534;labelBackgroundColor=#F8FAFC;exitX=0.3387;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="t2_vm" value="只读状态投影">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_t2_t3_down" edge="1" parent="1" source="t2_action" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#DB2777;strokeWidth=1.6;fontSize=10;fontColor=#9D174D;labelBackgroundColor=#F8FAFC;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.7742;entryY=0;entryDx=0;entryDy=0;" target="tier3_bg" value="强类型命令下发">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_t2_t1_up" edge="1" parent="1" source="t2_vm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#EC4899;strokeWidth=1.6;fontSize=10;fontColor=#9D174D;labelBackgroundColor=#F8FAFC;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.3387;entryY=1;entryDx=0;entryDy=0;" target="tier1_bg" value="属性绑定 / 视频帧">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_t1_t2_down" edge="1" parent="1" source="tier1_bg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#E11D48;strokeWidth=1.6;fontSize=10;fontColor=#9F1239;labelBackgroundColor=#F8FAFC;exitX=0.7742;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="t2_action" value="用户交互 / 快捷指令">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_sim_broker" edge="1" parent="1" source="s_sim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;dashed=1;strokeColor=#0284C7;strokeWidth=1.4;fontSize=10;fontColor=#0369A1;labelBackgroundColor=#FFFFFF;exitX=0.3731;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="e_broker" value="开发期替代赛事引擎">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_sim_video" edge="1" parent="1" source="s_sim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;dashed=1;strokeColor=#0284C7;strokeWidth=1.4;fontSize=10;fontColor=#0369A1;labelBackgroundColor=#FFFFFF;exitX=0.9015;exitY=0;exitDx=0;exitDy=0;entryX=0.128;entryY=1;entryDx=0;entryDy=0;" target="e_video" value="模拟视频流">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
